@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marina Larocca · Baile de Medicina</title>
+<meta name="description" content="Sábado, 13 de fevereiro de 2027, às 21h · Toque para abrir o convite.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marina Larocca · Baile de Medicina">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://cerimonialconvite.github.io/Baile-Medicina-Marina-Larocca/">
+<meta property="og:title" content="Marina Larocca · Baile de Medicina">
+<meta property="og:description" content="Sábado, 13 de fevereiro de 2027, às 21h · Toque para abrir o convite.">
+<meta property="og:image" content="https://cerimonialconvite.github.io/Baile-Medicina-Marina-Larocca/img/og.jpg">
+<meta property="og:image:secure_url" content="https://cerimonialconvite.github.io/Baile-Medicina-Marina-Larocca/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3f5834">
+<link rel="icon" href="img/og.jpg">
+<link rel="preload" href="img/poster.jpg?v=6" as="image">
+<link rel="preload" href="fontes/CormorantGaramond-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:"CG";src:url(fontes/CormorantGaramond-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"CG";src:url(fontes/CormorantGaramond-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+  @font-face{font-family:"CG";src:url(fontes/CormorantGaramond-Italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+  @font-face{font-family:"Pinyon";src:url(fontes/PinyonScript-Regular.woff2) format("woff2");font-display:swap}
+  :root{--verde:#3f5834;--ouro:#d8bd82;--creme:#e8e2ce}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--verde);min-height:100%}
+  body{font-family:"CG",Georgia,serif;color:var(--creme);-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+  html.trava,html.trava body{overflow:hidden;height:100%}
+  .tela{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:var(--verde);transition:opacity 1s ease}
+  .tela.oculta{opacity:0;pointer-events:none}
+  #abertura{cursor:pointer;background:#2f4a26;transition:opacity .9s ease}
+  #abertura video,#poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  #poster{transition:opacity .35s ease}
+  #abertura.tocando #poster{opacity:0}
+  #botao{position:absolute;left:50%;top:76%;transform:translate(-50%,-50%);padding:15px 30px 14px;border-radius:40px;border:1px solid rgba(232,206,150,.85);background:rgba(28,44,22,.38);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);color:#f1e2b8;font:600 clamp(13px,3.6vw,16px)/1 "CG",Georgia,serif;letter-spacing:.32em;text-transform:uppercase;white-space:nowrap;padding-left:calc(30px + .32em);cursor:pointer;box-shadow:0 0 0 0 rgba(226,200,142,.0);animation:chama 2.4s ease-in-out infinite;transition:opacity .4s ease}
+  @keyframes chama{0%,100%{box-shadow:0 0 0 0 rgba(226,200,142,0)}50%{box-shadow:0 0 22px 3px rgba(226,200,142,.38)}}
+  #abertura.tocando #botao{opacity:0;pointer-events:none}
+  @keyframes respira{0%,100%{opacity:.45}50%{opacity:1}}
+  #convite{position:relative;max-width:540px;margin:0 auto;aspect-ratio:1080/3260;background:url(img/fundo-convite.jpg?v=6) top/100% auto no-repeat}
+  .bloco{position:absolute;left:0;width:100%;opacity:0;transform:translateY(22px);transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+  .bloco.on,.contagem.on{opacity:1;transform:none}
+  .contagem{position:absolute;left:0;width:100%;top:52.147%;height:18.405%;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform:translateY(22px);transition:opacity 1.2s ease,transform 1.2s ease;container-type:inline-size}
+  .ouro{background:linear-gradient(180deg,#f2e0b0 0%,#d8bd82 45%,#b28e52 75%,#e2c88e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(1px 2px 1.5px rgba(20,34,16,.5))}
+  .contagem h2{font-family:"Pinyon",cursive;font-weight:400;font-size:11.5cqw;line-height:1.2;padding:0 .25em}
+  .contagem .sub{margin-top:1.6cqw;font-style:italic;font-size:4.1cqw;letter-spacing:.02em;color:var(--creme)}
+  .relogio{position:relative;display:flex;margin-top:5.5cqw;padding:3.2cqw 0 2.8cqw}
+  .relogio::before,.relogio::after{content:"";position:absolute;left:-2cqw;right:-2cqw;height:1px;background:linear-gradient(90deg,rgba(216,189,130,0),rgba(226,200,142,.95) 18%,rgba(226,200,142,.95) 82%,rgba(216,189,130,0))}
+  .relogio::before{top:0} .relogio::after{bottom:0}
+  .un{width:16.5cqw;text-align:center;position:relative}
+  .un+.un::before{content:"";position:absolute;left:0;top:12%;bottom:12%;width:1px;background:linear-gradient(180deg,rgba(226,200,142,0),rgba(226,200,142,.8),rgba(226,200,142,0))}
+  .un b{display:block;font-weight:600;font-size:9.2cqw;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+  .un small{display:block;margin-top:1.8cqw;font-weight:600;font-size:2.3cqw;letter-spacing:.3em;text-transform:uppercase;color:var(--creme);padding-left:.3em}
+  .losango{width:2.2cqw;height:2.2cqw;border:1px solid rgba(226,200,142,.9);transform:rotate(45deg);margin-top:3.4cqw}
+  .chegou{display:none;font-family:"Pinyon",cursive;font-size:11cqw;margin-top:3cqw}
+  .ponto{position:absolute;width:14.6%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;z-index:3;cursor:pointer}
+  .ponto::after{content:"";position:absolute;inset:-2px;border-radius:50%;animation:halo 2.6s ease-in-out infinite}
+  @keyframes halo{0%,100%{box-shadow:0 0 0 0 rgba(226,200,142,0)}50%{box-shadow:0 0 18px 3px rgba(226,200,142,.45)}}
+  #poeira{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+  #rsvp{position:fixed;inset:0;z-index:40;background:rgba(20,30,16,.72);display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .4s}
+  #rsvp.aberto{opacity:1;pointer-events:auto}
+  #rsvp .caixa{position:relative;width:100%;max-width:520px;height:min(86vh,760px);background:#f6f2e8;border-radius:14px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+  #rsvp iframe{width:100%;height:100%;border:0}
+  #rsvp .aviso{height:100%;font-weight:600;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:22px;color:#3f5834}
+  #rsvp .fechar{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;border:0;background:#3f5834;color:#f2e0b0;font-size:22px;cursor:pointer;z-index:2}
+  @media (prefers-reduced-motion:reduce){.bloco,.contagem{transition:none}}
+</style>
+</head>
+<body>
+<div id="abertura" class="tela" role="button" tabindex="0" aria-label="Toque para abrir o convite">
+  <video id="video" src="abertura.mp4?v=6" poster="img/poster.jpg?v=6" muted playsinline preload="auto"></video>
+  <img id="poster" src="img/poster.jpg?v=6" alt="Envelope verde com selo dourado">
+  <button id="botao" type="button"><span>toque para abrir</span></button>
+</div>
+<canvas id="poeira" aria-hidden="true"></canvas>
+
+<main id="convite" aria-label="Convite">
+  <img class="bloco" id="b-topo" src="img/b-topo.webp?v=6" alt="" style="top:9.018%;height:19.233%" data-atraso="0">
+  <img class="bloco" id="b-data" src="img/b-data.webp?v=6" alt="" style="top:30.675%;height:10.184%" data-atraso="0">
+  <section class="contagem" id="contagem" aria-label="Contagem regressiva">
+    <h2 class="ouro">Faltam</h2>
+    <p class="sub">para a minha grande noite</p>
+    <div class="relogio" id="relogio">
+      <div class="un"><b class="ouro" id="d">00</b><small>dias</small></div>
+      <div class="un"><b class="ouro" id="h">00</b><small>horas</small></div>
+      <div class="un"><b class="ouro" id="m">00</b><small>min</small></div>
+      <div class="un"><b class="ouro" id="s">00</b><small>seg</small></div>
+    </div>
+    <div class="chegou ouro" id="chegou">Chegou a grande noite!</div>
+  </section>
+  <img class="bloco" id="b-dress" src="img/b-dress.webp?v=6" alt="" style="top:43.988%;height:5.951%" data-atraso="0">
+  <img class="bloco" id="b-local" src="img/b-local.webp?v=6" alt="" style="top:72.822%;height:11.350%" data-atraso="0">
+  <img class="bloco" id="b-icones" src="img/b-icones.webp?v=6" alt="" style="top:85.706%;height:5.675%" data-atraso="0">
+  <a class="ponto" style="left:38.796%;top:88.528%" href="https://www.google.com/maps/search/?api=1&query=Cerimonial%20Caminho%20das%20%C3%81rvores%2C%20Alameda%20das%20Framboesas%2C%20151%20-%20Caminho%20das%20%C3%81rvores%2C%20Salvador%20-%20BA%2C%2041820-450" target="_blank" rel="noopener" aria-label="Abrir localização no mapa"></a>
+  <button class="ponto" id="abrir-rsvp" type="button" style="left:62.315%;top:88.528%;background:none;border:0" aria-label="Confirmar presença"></button>
+</main>
+
+<div id="rsvp" role="dialog" aria-label="Confirmar presença"><div class="caixa"><button class="fechar" type="button" aria-label="Fechar">×</button><div class="conteudo" style="height:100%"></div></div></div>
+
+<script>
+(function(){
+  var DATA_EVENTO='2027-02-13T21:00:00-03:00';
+  var FORMS_URL=''; // cole aqui o link do Google Forms
+  var raiz=document.documentElement, ab=document.getElementById('abertura'), video=document.getElementById('video');
+  var semMov=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, aberto=false, fim=false;
+  var INICIO_FADE=7.5; // segundos do vídeo em que o convite começa a aparecer
+  raiz.classList.add('trava'); if('scrollRestoration' in history) history.scrollRestoration='manual';
+  try{ video.load(); }catch(e){}
+  function abrir(){
+    if(aberto) return; aberto=true;
+    var p=video.play();
+    if(p&&p.then) p.then(function(){ ab.classList.add('tocando'); }).catch(revelar); else ab.classList.add('tocando');
+    setTimeout(revelar,10000);
+  }
+  video.addEventListener('timeupdate',function(){ if(video.currentTime>=INICIO_FADE) revelar(); });
+  video.addEventListener('ended',revelar);
+  function revelar(){
+    if(fim) return; fim=true;
+    raiz.classList.remove('trava'); window.scrollTo(0,0);
+    ab.classList.add('oculta'); setTimeout(function(){ ab.remove(); },1000);
+    entradas();
+  }
+  ab.addEventListener('click',abrir);
+  ab.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); abrir(); } });
+
+  /* entradas: blocos aparecem ao rolar */
+  function entradas(){
+    var els=[].slice.call(document.querySelectorAll('.bloco,.contagem'));
+    if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('on')}); iniciaContagem(); return; }
+    var obs=new IntersectionObserver(function(es){ es.forEach(function(e){ if(!e.isIntersecting) return; var t=e.target; setTimeout(function(){ t.classList.add('on'); if(t.id==='contagem') iniciaContagem(); }, t.id==='b-data'?250:0); obs.unobserve(t); }); },{threshold:.2});
+    els.forEach(function(e){ obs.observe(e); });
+  }
+
+  /* contagem */
+  var alvo=new Date(DATA_EVENTO).getTime(), comecou=false, dois=function(n){return (n<10?'0':'')+n};
+  function valores(){ var r=Math.max(0,alvo-Date.now()), t=Math.floor(r/1000); return [Math.floor(t/86400),Math.floor(t%86400/3600),Math.floor(t%3600/60),t%60,r]; }
+  function escreve(v){ ['d','h','m','s'].forEach(function(id,i){ document.getElementById(id).textContent=dois(v[i]); }); }
+  function acabou(){ document.getElementById('relogio').style.display='none'; document.querySelector('.contagem .sub').style.display='none'; document.querySelector('.contagem h2').style.display='none'; document.getElementById('chegou').style.display='block'; }
+  function iniciaContagem(){
+    if(comecou) return; comecou=true;
+    var v=valores(); if(v[4]<=0){ acabou(); return; }
+    function tique(){ var v=valores(); if(v[4]<=0){ acabou(); return; } escreve(v); setTimeout(tique,1000-Date.now()%1000); }
+    if(semMov){ tique(); return; }
+    var t0=null, dur=1700;
+    (function sobe(ts){ if(t0===null) t0=ts; var p=Math.min(1,(ts-t0)/dur), e=1-Math.pow(1-p,3), a=valores();
+      escreve([Math.round(a[0]*e),Math.round(a[1]*e),Math.round(a[2]*e),Math.round(a[3]*e)]);
+      if(p<1) requestAnimationFrame(sobe); else tique(); })(performance.now());
+  }
+
+  /* poeira dourada sutil */
+  var cv=document.getElementById('poeira'), cx=cv.getContext('2d'), dpr=Math.min(2,devicePixelRatio||1), parts=[];
+  function tam(){ cv.width=innerWidth*dpr; cv.height=innerHeight*dpr; } tam(); addEventListener('resize',tam);
+  if(!semMov){
+    for(var i=0;i<28;i++) parts.push({x:Math.random(),y:Math.random(),r:.6+Math.random()*1.4,v:.0001+Math.random()*.0003,f:Math.random()*6.28,a:.12+Math.random()*.38});
+    (function voa(){ cx.clearRect(0,0,cv.width,cv.height);
+      parts.forEach(function(p){ p.y-=p.v; p.f+=.012; if(p.y<-.02){p.y=1.02;p.x=Math.random();}
+        var x=(p.x+Math.sin(p.f)*.012)*cv.width, y=p.y*cv.height, r=p.r*dpr, al=p.a*(.6+.4*Math.sin(p.f*1.7));
+        var g=cx.createRadialGradient(x,y,0,x,y,r*3); g.addColorStop(0,'rgba(255,230,165,'+al+')'); g.addColorStop(1,'rgba(255,230,165,0)');
+        cx.fillStyle=g; cx.beginPath(); cx.arc(x,y,r*3,0,6.283); cx.fill(); });
+      requestAnimationFrame(voa); })();
+  }
+
+  /* confirmação de presença */
+  var rsvp=document.getElementById('rsvp'), cont=rsvp.querySelector('.conteudo');
+  document.getElementById('abrir-rsvp').addEventListener('click',function(){
+    if(!cont.firstChild) cont.innerHTML=FORMS_URL?'<iframe src="'+FORMS_URL+(FORMS_URL.indexOf('?')<0?'?':'&')+'embedded=true" title="Confirmar presença" loading="lazy"></iframe>':'<div class="aviso">A confirmação de presença estará disponível em breve.</div>';
+    rsvp.classList.add('aberto'); document.body.style.overflow='hidden';
+  });
+  function fechar(){ rsvp.classList.remove('aberto'); document.body.style.overflow=''; }
+  rsvp.querySelector('.fechar').addEventListener('click',fechar);
+  rsvp.addEventListener('click',function(e){ if(e.target===rsvp) fechar(); });
+  addEventListener('keydown',function(e){ if(e.key==='Escape') fechar(); });
+})();
+</script>
+</body>
+</html>
