@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#3f5834">
 <link rel="icon" href="img/og.jpg">
-<link rel="preload" href="img/poster.jpg?v=7" as="image">
+<link rel="preload" href="img/poster.jpg?v=8" as="image">
 <link rel="preload" href="fontes/CormorantGaramond-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   @font-face{font-family:"CG";src:url(fontes/CormorantGaramond-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -34,7 +34,7 @@
   .tela{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:var(--verde);transition:opacity 1s ease}
   .tela.oculta{opacity:0;pointer-events:none}
   #abertura{cursor:pointer;background:#2f4a26;transition:opacity .9s ease}
-  .borrao{position:absolute;inset:-60px;background:url(img/poster.jpg?v=7) center/cover;filter:blur(24px) brightness(.75)}
+  .borrao{position:absolute;inset:-60px;background:url(img/poster.jpg?v=8) center/cover;filter:blur(24px) brightness(.75)}
   .quadro{position:relative;height:100%;width:min(100%,calc(100vh * 9 / 16));overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.35)}
   #abertura video,#poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
   #poster{transition:opacity .35s ease}
@@ -43,7 +43,7 @@
   @keyframes chama{0%,100%{box-shadow:0 0 0 0 rgba(226,200,142,0)}50%{box-shadow:0 0 22px 3px rgba(226,200,142,.38)}}
   #abertura.tocando #botao{opacity:0;pointer-events:none}
   @keyframes respira{0%,100%{opacity:.45}50%{opacity:1}}
-  #convite{position:relative;max-width:540px;margin:0 auto;aspect-ratio:1080/3260;background:url(img/fundo-convite.jpg?v=7) top/100% auto no-repeat}
+  #convite{position:relative;max-width:540px;margin:0 auto;aspect-ratio:1080/3260;background:url(img/fundo-convite.jpg?v=8) top/100% auto no-repeat}
   .bloco{position:absolute;left:0;width:100%;opacity:0;transform:translateY(22px);transition:opacity 1.2s ease,transform 1.2s cubic-bezier(.2,.7,.2,1);pointer-events:none}
   .bloco.on,.contagem.on{opacity:1;transform:none}
   .contagem{position:absolute;left:0;width:100%;top:52.147%;height:18.405%;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform:translateY(22px);transition:opacity 1.2s ease,transform 1.2s ease;container-type:inline-size}
@@ -76,16 +76,16 @@
 <div id="abertura" class="tela" role="button" tabindex="0" aria-label="Toque para abrir o convite">
   <div class="borrao"></div>
   <div class="quadro">
-    <video id="video" src="abertura.mp4?v=7" poster="img/poster.jpg?v=7" muted playsinline preload="auto"></video>
-    <img id="poster" src="img/poster.jpg?v=7" alt="Envelope verde com selo dourado">
+    <video id="video" src="abertura.mp4?v=8" poster="img/poster.jpg?v=8" muted playsinline preload="auto"></video>
+    <img id="poster" src="img/poster.jpg?v=8" alt="Envelope verde com selo dourado">
     <button id="botao" type="button"><span>toque para abrir</span></button>
   </div>
 </div>
 <canvas id="poeira" aria-hidden="true"></canvas>
 
 <main id="convite" aria-label="Convite">
-  <img class="bloco" id="b-topo" src="img/b-topo.webp?v=7" alt="" style="top:9.018%;height:19.233%" data-atraso="0">
-  <img class="bloco" id="b-data" src="img/b-data.webp?v=7" alt="" style="top:30.675%;height:10.184%" data-atraso="0">
+  <img class="bloco" id="b-topo" src="img/b-topo.webp?v=8" alt="" style="top:9.018%;height:19.233%" data-atraso="0">
+  <img class="bloco" id="b-data" src="img/b-data.webp?v=8" alt="" style="top:30.675%;height:10.184%" data-atraso="0">
   <section class="contagem" id="contagem" aria-label="Contagem regressiva">
     <h2 class="ouro">Faltam</h2>
     <p class="sub">para a minha grande noite</p>
@@ -97,9 +97,9 @@
     </div>
     <div class="chegou ouro" id="chegou">Chegou a grande noite!</div>
   </section>
-  <img class="bloco" id="b-dress" src="img/b-dress.webp?v=7" alt="" style="top:43.988%;height:5.951%" data-atraso="0">
-  <img class="bloco" id="b-local" src="img/b-local.webp?v=7" alt="" style="top:72.822%;height:11.350%" data-atraso="0">
-  <img class="bloco" id="b-icones" src="img/b-icones.webp?v=7" alt="" style="top:85.706%;height:5.675%" data-atraso="0">
+  <img class="bloco" id="b-dress" src="img/b-dress.webp?v=8" alt="" style="top:43.988%;height:5.951%" data-atraso="0">
+  <img class="bloco" id="b-local" src="img/b-local.webp?v=8" alt="" style="top:72.822%;height:11.350%" data-atraso="0">
+  <img class="bloco" id="b-icones" src="img/b-icones.webp?v=8" alt="" style="top:85.706%;height:5.675%" data-atraso="0">
   <a class="ponto" style="left:38.796%;top:88.528%" href="https://www.google.com/maps/search/?api=1&query=Cerimonial%20Caminho%20das%20%C3%81rvores%2C%20Alameda%20das%20Framboesas%2C%20151%20-%20Caminho%20das%20%C3%81rvores%2C%20Salvador%20-%20BA%2C%2041820-450" target="_blank" rel="noopener" aria-label="Abrir localização no mapa"></a>
   <button class="ponto" id="abrir-rsvp" type="button" style="left:62.315%;top:88.528%;background:none;border:0" aria-label="Confirmar presença"></button>
 </main>
@@ -112,14 +112,14 @@
   var FORMS_URL=''; // cole aqui o link do Google Forms
   var raiz=document.documentElement, ab=document.getElementById('abertura'), video=document.getElementById('video');
   var semMov=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, aberto=false, fim=false;
-  var INICIO_FADE=7.5; // segundos do vídeo em que o convite começa a aparecer
+  var INICIO_FADE=4.7; // segundos do vídeo em que o convite começa a aparecer
   raiz.classList.add('trava'); if('scrollRestoration' in history) history.scrollRestoration='manual';
   try{ video.load(); }catch(e){}
   function abrir(){
     if(aberto) return; aberto=true;
     var p=video.play();
     if(p&&p.then) p.then(function(){ ab.classList.add('tocando'); }).catch(revelar); else ab.classList.add('tocando');
-    setTimeout(revelar,10000);
+    setTimeout(revelar,7500);
   }
   video.addEventListener('timeupdate',function(){ if(video.currentTime>=INICIO_FADE) revelar(); });
   video.addEventListener('ended',revelar);
